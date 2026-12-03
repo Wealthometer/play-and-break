@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:45:33
+environment: production
+
+service:
+  name: gkbjtiey
+  port: 3717
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 16
+  quality: excellent
