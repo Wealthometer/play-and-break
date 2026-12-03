@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T21:24:09",
+                     "branch":  "chore/add-config-5913",
+                     "quality":  "excellent"
+                 },
+    "data":  {
+                 "id":  3966,
+                 "type":  "user",
+                 "payload":  "KmEgPjbVdelWqvyfHLhGcZYMRwDtIoap",
+                 "priority":  3,
+                 "status":  "inactive"
+             }
+}
