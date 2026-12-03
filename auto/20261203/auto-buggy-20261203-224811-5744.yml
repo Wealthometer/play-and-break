@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 22:48:11
+environment: development
+
+service:
+  name: rktvujzo
+  port: 3859
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  quality: buggy
