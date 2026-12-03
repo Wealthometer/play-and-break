@@ -1,0 +1,14 @@
+# Generated: 2026-12-03 03:57:47
+version: '1.7'
+environment: production
+
+service:
+  name: hgcwiujv
+  port: 3063
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 12
+  retries: 4
+  quality: standard
