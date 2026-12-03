@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 23:01:45
+environment: development
+
+service:
+  name: brwqzpfj
+  port: 3381
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 53
+  quality: standard
