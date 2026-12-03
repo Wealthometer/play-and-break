@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:34:07
+environment: production
+
+service:
+  name: yhzmdvtf
+  port: 3833
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 39
+  quality: excellent
