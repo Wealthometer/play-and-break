@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:25:27
+environment: staging
+
+service:
+  name: qhmsiocd
+  port: 3365
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 36
+  quality: standard
