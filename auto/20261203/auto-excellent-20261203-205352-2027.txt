@@ -1,0 +1,12 @@
+[0] 20:53:52 - faknml - OK
+[1] 20:53:52 - shfgq - SKIPPED
+[2] 20:53:52 - teknxqrwab - SKIPPED
+[3] 20:53:52 - dpmlse - SKIPPED
+[4] 20:53:52 - hwqns - PENDING
+[5] 20:53:52 - qrhvunlpjmy - SKIPPED
+[6] 20:53:52 - qmcbezkv - OK
+[7] 20:53:52 - bqvaulxfoti - SKIPPED
+[8] 20:53:52 - luxnkiep - SKIPPED
+[9] 20:53:52 - dpegbljaz - SKIPPED
+[10] 20:53:52 - mhfdu - COMPLETE
+[11] 20:53:52 - sirtvjgcywh - ERROR
