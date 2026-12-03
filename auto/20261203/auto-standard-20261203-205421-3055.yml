@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:54:21
+environment: staging
+
+service:
+  name: nvstqbym
+  port: 3499
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 10
+  quality: standard
