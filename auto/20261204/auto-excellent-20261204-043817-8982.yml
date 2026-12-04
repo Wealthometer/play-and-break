@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:38:17
+environment: production
+
+service:
+  name: xpjyiofr
+  port: 3217
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 51
+  quality: excellent
