@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:40:47
+environment: staging
+
+service:
+  name: hjuaqmcr
+  port: 3212
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 47
+  quality: standard
