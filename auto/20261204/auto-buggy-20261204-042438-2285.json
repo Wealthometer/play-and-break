@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T04:24:38",
+                     "branch":  "refactor/fix-utils-1886",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  3285,
+                 "type":  "user",
+                 "payload":  "ycpeatRgNJwudBDrTXxZFnISKjkvbCLA",
+                 "priority":  4
+             }
+}
