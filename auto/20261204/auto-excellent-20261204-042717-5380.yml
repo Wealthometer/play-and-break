@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:27:17
+environment: staging
+
+service:
+  name: wlxojfat
+  port: 3768
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 15
+  quality: excellent
