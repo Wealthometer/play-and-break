@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:30:46",
+                     "branch":  "bugfix/add-config-2194",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  6604,
+                 "type":  "event",
+                 "payload":  "xvCQijTNLkynIgboZtwuSlschVEYKArJ",
+                 "priority":  1,
+                 "status":  "inactive"
+             }
+}
