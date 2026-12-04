@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:15:38",
+                     "branch":  "bugfix/optimize-handler-3340",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  6808,
+                 "type":  "system",
+                 "payload":  "cPfCDWRaUwlmQHVjLBNbFoGOrxsgKTkp",
+                 "priority":  4
+             }
+}
